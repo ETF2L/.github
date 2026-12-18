@@ -1,0 +1,64 @@
+# Copyright 2026 davenonymous
+#
+# Layout of the public org profile (profile/README.md), which
+# scripts/generate-profile.py builds from this file and the org's repos.
+#
+# Repos of the kinds listed in `exclude`, and repos in `hidden`, never appear.
+# Every other repo lands in exactly one section, by the first rule that
+# matches:
+#   1. it is listed in a section's `repos`,
+#   2. it is archived                  -> the section with `archived = true`,
+#   3. no push for `legacy_after_days` -> the section with `inactive = true`,
+#   4. it is a fork                    -> the section with `forks = true`,
+#   5. its name starts with a section's `name_prefix`,
+#   6. otherwise                       -> "Other", shown only when not empty.
+#
+# Sections appear in the order they are listed here; empty ones are left out.
+# `layout = "upstream"` shows the repo's pull requests to other projects
+# instead of release and issue counts. `collapsed = true` folds the table away.
+# A `[sections.language_marks]` table puts a mark in front of the section's
+# repos by their main language, e.g. SourcePawn = { mark = "...", label = "plugin" };
+# a legend under the section heading explains the marks that occur.
+#
+# Optional top-level keys:
+#   intro             = Markdown shown above the tables.
+#   exclude           = kinds of repos left out entirely, before any section
+#                       rule: "private", "archived", "inactive", "forks".
+#   show_issue_counts = false drops the "Issues / PRs" column.
+
+intro = """
+The European Team Fortress 2 League runs competitive TF2 leagues and cups
+across Europe. Here you find the open-source side of it: our ruleset, the
+configs and image our game servers run. But also the SourceMod plugins,
+extensions and tools we build and share with the community.
+
+More about the league at [etf2l.org](https://etf2l.org).
+"""
+
+# Kinds of repos the public profile leaves out.
+exclude = ["private", "archived", "inactive", "forks"]
+
+# Repos that never appear on the profile.
+hidden = [".github", "kofi-discord-webhook"]
+
+# Days without a push after which a repo counts as inactive.
+legacy_after_days = 365
+
+show_issue_counts = false
+
+[[sections]]
+title = "League"
+repos = ["rules", "gameserver", "gameserver-configs"]
+
+[[sections]]
+title = "SourceMod"
+name_prefix = "sm-"
+repos = ["plugins"]
+
+[sections.language_marks]
+SourcePawn = { mark = "\U0001F50C", label = "plugin" }
+"C++" = { mark = "\U0001F9E9", label = "extension" }
+
+[[sections]]
+title = "Tooling"
+repos = ["sm-pkg", "mm-gamedata-recipes", "tf2-update-trigger"]
