@@ -11,7 +11,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261219.1](https://github.com/ETF2L/gameserver/releases/tag/20261219.1) | 2026-12-19 |
+| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261219.2](https://github.com/ETF2L/gameserver/releases/tag/20261219.2) | 2026-12-19 |
 | [gameserver-configs](https://github.com/ETF2L/gameserver-configs) | League configs for Team Fortress 2 servers. | [1.0.30](https://github.com/ETF2L/gameserver-configs/releases/tag/1.0.30) | 2026-12-19 |
 | [rules](https://github.com/ETF2L/rules) | ETF2L ruleset | - | 2026-12-02 |
 
@@ -34,6 +34,6 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| [tf2-update-trigger](https://github.com/ETF2L/tf2-update-trigger) | Starts a GitHub Actions workflow in your repository whenever a new Team Fortress 2 update comes out. | - | 2026-12-17 |
+| [tf2-update-trigger](https://github.com/ETF2L/tf2-update-trigger) | Starts a GitHub Actions workflow in your repository whenever a new Team Fortress 2 update comes out. | - | 2026-12-19 |
 | [mm-gamedata-recipes](https://github.com/ETF2L/mm-gamedata-recipes) | Automatic recipe-based updates of gamedata for TF2 plugins and extensions | [v1.2.1](https://github.com/ETF2L/mm-gamedata-recipes/releases/tag/v1.2.1) | 2026-12-16 |
 | [sm-pkg](https://github.com/ETF2L/sm-pkg) | A package manager for SourceMod game servers | [v1.0.0](https://github.com/ETF2L/sm-pkg/releases/tag/v1.0.0) | 2026-12-08 |
