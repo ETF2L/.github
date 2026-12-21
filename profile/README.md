@@ -11,7 +11,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261219.2](https://github.com/ETF2L/gameserver/releases/tag/20261219.2) | 2026-12-19 |
+| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261221.1](https://github.com/ETF2L/gameserver/releases/tag/20261221.1) | 2026-12-21 |
 | [gameserver-configs](https://github.com/ETF2L/gameserver-configs) | League configs for Team Fortress 2 servers. | [1.0.30](https://github.com/ETF2L/gameserver-configs/releases/tag/1.0.30) | 2026-12-19 |
 | [rules](https://github.com/ETF2L/rules) | ETF2L ruleset | - | 2026-12-02 |
 
@@ -21,7 +21,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| 🔌 [plugins](https://github.com/ETF2L/plugins) | ETF2L SourceMod plugins | [v0.11.0](https://github.com/ETF2L/plugins/releases/tag/v0.11.0) | 2026-12-19 |
+| 🔌 [plugins](https://github.com/ETF2L/plugins) | ETF2L SourceMod plugins | [v0.11.0](https://github.com/ETF2L/plugins/releases/tag/v0.11.0) | 2026-12-20 |
 | 🧩 [sm-stv-cameras](https://github.com/ETF2L/sm-stv-cameras) | SourceMod extension to move entities with precognition in SourceTV (TF2 only, requires tv_delay >= 10) | [v1.0.0](https://github.com/ETF2L/sm-stv-cameras/releases/tag/v1.0.0) | 2026-12-05 |
 | 🧩 [sm-tf2-demo-add-data](https://github.com/ETF2L/sm-tf2-demo-add-data) | SourceMod extension for TF2 that lets plugins write their own data into the SourceTV demos | [v1.1.0](https://github.com/ETF2L/sm-tf2-demo-add-data/releases/tag/v1.1.0) | 2026-12-04 |
 | 🧩 [sm-tf2-director](https://github.com/ETF2L/sm-tf2-director) | An automatic camera director for Team Fortress 2's SourceTV | [v1.0.0](https://github.com/ETF2L/sm-tf2-director/releases/tag/v1.0.0) | 2026-12-03 |
@@ -34,6 +34,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
+| [sm-pkg-index](https://github.com/ETF2L/sm-pkg-index) | The ETF2L's package index for smpkg | [index](https://github.com/ETF2L/sm-pkg-index/releases/tag/index) | 2026-12-21 |
+| [sm-pkg](https://github.com/ETF2L/sm-pkg) | A package manager for SourceMod game servers | [v1.0.0](https://github.com/ETF2L/sm-pkg/releases/tag/v1.0.0) | 2026-12-21 |
+| [mm-gamedata-recipes](https://github.com/ETF2L/mm-gamedata-recipes) | Automatic recipe-based updates of gamedata for TF2 plugins and extensions | [v1.2.1](https://github.com/ETF2L/mm-gamedata-recipes/releases/tag/v1.2.1) | 2026-12-20 |
 | [tf2-update-trigger](https://github.com/ETF2L/tf2-update-trigger) | Starts a GitHub Actions workflow in your repository whenever a new Team Fortress 2 update comes out. | - | 2026-12-19 |
-| [mm-gamedata-recipes](https://github.com/ETF2L/mm-gamedata-recipes) | Automatic recipe-based updates of gamedata for TF2 plugins and extensions | [v1.2.1](https://github.com/ETF2L/mm-gamedata-recipes/releases/tag/v1.2.1) | 2026-12-16 |
-| [sm-pkg](https://github.com/ETF2L/sm-pkg) | A package manager for SourceMod game servers | [v1.0.0](https://github.com/ETF2L/sm-pkg/releases/tag/v1.0.0) | 2026-12-08 |
