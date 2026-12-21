@@ -61,4 +61,4 @@ SourcePawn = { mark = "\U0001F50C", label = "plugin" }
 
 [[sections]]
 title = "Tooling"
-repos = ["sm-pkg", "mm-gamedata-recipes", "tf2-update-trigger"]
+repos = ["sm-pkg", "sm-pkg-index", "mm-gamedata-recipes", "tf2-update-trigger"]
