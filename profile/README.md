@@ -21,7 +21,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| 🔌 [plugins](https://github.com/ETF2L/plugins) | ETF2L SourceMod plugins | [v0.11.0](https://github.com/ETF2L/plugins/releases/tag/v0.11.0) | 2026-12-21 |
+| 🔌 [plugins](https://github.com/ETF2L/plugins) | ETF2L SourceMod plugins | [v0.11.0](https://github.com/ETF2L/plugins/releases/tag/v0.11.0) | 2026-12-24 |
 | 🧩 [sm-tf2-demo-add-data](https://github.com/ETF2L/sm-tf2-demo-add-data) | SourceMod extension for TF2 that lets plugins write their own data into the SourceTV demos | [v1.2.0](https://github.com/ETF2L/sm-tf2-demo-add-data/releases/tag/v1.2.0) | 2026-12-21 |
 | 🧩 [sm-tf2-director](https://github.com/ETF2L/sm-tf2-director) | An automatic camera director for Team Fortress 2's SourceTV | [v1.1.0](https://github.com/ETF2L/sm-tf2-director/releases/tag/v1.1.0) | 2026-12-21 |
 | 🧩 [sm-archive](https://github.com/ETF2L/sm-archive) | SourceMod extension that (de)compresses files and archives | [v1.1.0](https://github.com/ETF2L/sm-archive/releases/tag/v1.1.0) | 2026-12-21 |
