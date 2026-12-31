@@ -11,7 +11,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261228.1](https://github.com/ETF2L/gameserver/releases/tag/20261228.1) | 2026-12-28 |
+| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261231.2](https://github.com/ETF2L/gameserver/releases/tag/20261231.2) | 2026-12-31 |
 | [gameserver-configs](https://github.com/ETF2L/gameserver-configs) | League configs for Team Fortress 2 servers. | [1.0.30](https://github.com/ETF2L/gameserver-configs/releases/tag/1.0.30) | 2026-12-19 |
 | [rules](https://github.com/ETF2L/rules) | ETF2L ruleset | - | 2026-12-02 |
 
