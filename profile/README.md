@@ -11,7 +11,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261231.2](https://github.com/ETF2L/gameserver/releases/tag/20261231.2) | 2026-12-31 |
+| [gameserver](https://github.com/ETF2L/gameserver) | Docker TF2 servers - smaller and faster updates for your competitive matches | [20261231.3](https://github.com/ETF2L/gameserver/releases/tag/20261231.3) | 2026-12-31 |
 | [gameserver-configs](https://github.com/ETF2L/gameserver-configs) | League configs for Team Fortress 2 servers. | [1.0.30](https://github.com/ETF2L/gameserver-configs/releases/tag/1.0.30) | 2026-12-19 |
 | [rules](https://github.com/ETF2L/rules) | ETF2L ruleset | - | 2026-12-02 |
 
@@ -21,7 +21,7 @@ More about the league at [etf2l.org](https://etf2l.org).
 
 | Repo | Description | Release | Last push |
 |---|---|---|---|
-| 🔌 [plugins](https://github.com/ETF2L/plugins) | ETF2L SourceMod plugins | [v0.11.0](https://github.com/ETF2L/plugins/releases/tag/v0.11.0) | 2026-12-24 |
+| 🔌 [plugins](https://github.com/ETF2L/plugins) | ETF2L SourceMod plugins | [v0.11.0](https://github.com/ETF2L/plugins/releases/tag/v0.11.0) | 2026-12-31 |
 | 🧩 [sm-tf2-demo-add-data](https://github.com/ETF2L/sm-tf2-demo-add-data) | SourceMod extension for TF2 that lets plugins write their own data into the SourceTV demos | [v1.2.0](https://github.com/ETF2L/sm-tf2-demo-add-data/releases/tag/v1.2.0) | 2026-12-21 |
 | 🧩 [sm-tf2-director](https://github.com/ETF2L/sm-tf2-director) | An automatic camera director for Team Fortress 2's SourceTV | [v1.1.0](https://github.com/ETF2L/sm-tf2-director/releases/tag/v1.1.0) | 2026-12-21 |
 | 🧩 [sm-archive](https://github.com/ETF2L/sm-archive) | SourceMod extension that (de)compresses files and archives | [v1.1.0](https://github.com/ETF2L/sm-archive/releases/tag/v1.1.0) | 2026-12-21 |
